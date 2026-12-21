@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://donatopirolo.github.io/sitemap.xml

@@ -39,6 +39,9 @@ h3{font-size:21px;line-height:1.3;letter-spacing:-.03em}
 footer{background:#141414;color:#d9d8d2;margin-top:90px;padding:40px 0;font-size:15px}
 footer .w{display:flex;justify-content:space-between;gap:14px 30px;flex-wrap:wrap}
 footer .lk{font-weight:400}
+.lista .dove{color:#4a4a48;margin-top:2px}
+.punti{margin:10px 0 0;padding-left:20px}.punti li{padding:3px 0;font-size:16px;line-height:1.6}
+.fitta>li{padding:16px 0}
 @media(max-width:760px){
 .hero{grid-template-columns:1fr;gap:0}.hero>div{padding:36px 0 28px}.hero img{width:230px;margin:0 auto}
 .lista>li{grid-template-columns:1fr}.passi{grid-template-columns:1fr}main section{padding-top:56px}.barra{gap:2px 24px;padding-top:14px;padding-bottom:8px}}
